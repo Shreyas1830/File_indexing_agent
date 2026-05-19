@@ -1,0 +1,193 @@
+2026-05-19 07:35:23,439 | INFO     | app.services.indexing_service | Discovered 4 source files under /tmp/tmp6e8r53yh
+{
+  "agent": "file-index-agent",
+  "version": "1.0.0",
+  "root_path": "/tmp/tmp6e8r53yh",
+  "summary": {
+    "total_files": 4,
+    "languages_detected": {
+      "python": 1,
+      "go": 1,
+      "java": 1,
+      "javascript": 1
+    },
+    "total_functions": 10,
+    "total_classes": 4,
+    "total_routes": 9,
+    "all_dependencies": [
+      "bcrypt",
+      "com",
+      "express",
+      "fastapi",
+      "gin",
+      "gorm",
+      "http",
+      "jose",
+      "jsonwebtoken"
+    ]
+  },
+  "files": [
+    {
+      "file": "authController.py",
+      "path": "/controllers/authController.py",
+      "language": "python",
+      "size_bytes": 372,
+      "imports": [
+        "bcrypt",
+        "jose",
+        "fastapi"
+      ],
+      "classes": [
+        "AuthController"
+      ],
+      "functions": [
+        "login_user",
+        "register_user",
+        "verify_jwt"
+      ],
+      "exports": [
+        "login_user",
+        "register_user",
+        "verify_jwt"
+      ],
+      "api_routes": [
+        {
+          "method": "POST",
+          "path": "/auth/login",
+          "handler": "login_user"
+        },
+        {
+          "method": "POST",
+          "path": "/auth/register",
+          "handler": "register_user"
+        }
+      ],
+      "dependencies": [
+        "bcrypt",
+        "fastapi",
+        "jose"
+      ],
+      "parse_errors": []
+    },
+    {
+      "file": "productHandler.go",
+      "path": "/go/productHandler.go",
+      "language": "go",
+      "size_bytes": 366,
+      "imports": [
+        "github.com/gin-gonic/gin",
+        "gorm.io/gorm",
+        "net/http"
+      ],
+      "classes": [
+        "ProductHandler"
+      ],
+      "functions": [
+        "GetProduct",
+        "CreateProduct",
+        "main"
+      ],
+      "exports": [
+        "GetProduct",
+        "CreateProduct"
+      ],
+      "api_routes": [
+        {
+          "method": "GET",
+          "path": "/products/:id",
+          "handler": ""
+        },
+        {
+          "method": "POST",
+          "path": "/products",
+          "handler": ""
+        }
+      ],
+      "dependencies": [
+        "gin",
+        "gorm",
+        "http"
+      ],
+      "parse_errors": []
+    },
+    {
+      "file": "OrderController.java",
+      "path": "/java/OrderController.java",
+      "language": "java",
+      "size_bytes": 354,
+      "imports": [
+        "com.example.service.OrderService"
+      ],
+      "classes": [
+        "OrderController"
+      ],
+      "functions": [
+        "getOrder",
+        "createOrder"
+      ],
+      "exports": [
+        "getOrder",
+        "createOrder"
+      ],
+      "api_routes": [
+        {
+          "method": "GET",
+          "path": "/{id}",
+          "handler": ""
+        },
+        {
+          "method": "POST",
+          "path": "/",
+          "handler": ""
+        }
+      ],
+      "dependencies": [
+        "com"
+      ],
+      "parse_errors": []
+    },
+    {
+      "file": "userRoutes.js",
+      "path": "/routes/userRoutes.js",
+      "language": "javascript",
+      "size_bytes": 387,
+      "imports": [
+        "express",
+        "jsonwebtoken"
+      ],
+      "classes": [
+        "UserController"
+      ],
+      "functions": [
+        "createUser",
+        "deleteUser"
+      ],
+      "exports": [
+        "router"
+      ],
+      "api_routes": [
+        {
+          "method": "GET",
+          "path": "/users/:id",
+          "handler": ""
+        },
+        {
+          "method": "POST",
+          "path": "/users",
+          "handler": ""
+        },
+        {
+          "method": "DELETE",
+          "path": "/users/:id",
+          "handler": ""
+        }
+      ],
+      "dependencies": [
+        "express",
+        "jsonwebtoken"
+      ],
+      "parse_errors": []
+    }
+  ],
+  "errors": []
+}
